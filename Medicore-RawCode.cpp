@@ -7,7 +7,8 @@
 #include <string>
 using namespace std;
 
-class Person {
+class Person 
+{
 protected:
 	int    id;
 	string name;
