@@ -16,7 +16,7 @@
 16,Adnan Baig,Pediatrician,03574567906,adnan123,3300
 17,Muneeb Ashraf,Orthopedic,03684567907,muneeb123,4600
 18,Rizwan Tariq,Gynecologist,03794567908,rizwan123,3900
-19,Adeel Chaudhry,ENT Specialist,03814567909,adeel123,2700
+19,Adeel Chaudhry,ENT Specialist,03814567909,adeel123,4200
 20,Hasnain Mir,Psychiatrist,03924567910,hasnain123,3600
 21,Shayan Mughal,Oncologist,03034567911,shayan123,6500
 22,Dawood Khan,Endocrinologist,03144567912,dawood123,3400
